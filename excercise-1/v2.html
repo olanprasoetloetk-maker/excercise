@@ -7,7 +7,7 @@
 </head>
 <body>
 	<h1>JavaScript Excercise 2</h1>
-	 ชื่อ: 	<input type="" id="userName"
+	 ชื่อ:<input type="text" id="userName"
 	 placeholder="กรอกชื่อที่นี่จ้า"> 
 
 	<button 
@@ -18,7 +18,7 @@
 
 	<img id="myImg"src="img/pic_bulboff.gif">
 	
-	<button onclick="document.getElementById('myImg').src='img/pic_bulboff.gif' ">
+	<button onclick="turnOff()">
 		Turn off the light	
 	</button>
 
@@ -31,12 +31,14 @@
 			//นำ userName แสดงผลที่ id ชื่อว่า statusText
 			let userName = document.getElementById('userName').value
 			// นำ userName แสดงผลที่ id ชื่อว่า statusText
-				textContent = userName+'เปิดไฟ'
+			document.getElementById('statusText').textContent = userName+'เปิดไฟ'
 		}
 		function turnOff() {
 			document.getElementById('myImg').src='img/pic_bulboff.gif'
-			let userName = document.getElementById('statusText').value
-				textContent = userName+'ปิดไฟ'
+			 // รับชื่อจากช่องกรอกข้อมูล
+			let userName = document.getElementById('userName').value
+			 // แสดงข้อความ
+			document.getElementById('statusText').textContent = userName+'ปิดไฟ'
 		}
 
 	</script>
